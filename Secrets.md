@@ -1,7 +1,7 @@
 # Secrets
 
-private github repo: https://karmasync.com
+https://karmasync.com - github 
 
-private npm repo: https://synctea.com
+https://synctea.com - nam
 
 registration is open :)
