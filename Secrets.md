@@ -1,7 +1,7 @@
 # Secrets
 
-https://karmasync.com - github 
+https://karmasync.com 
 
-https://synctea.com - nam
+https://synctea.com 
 
 registration is open :)
